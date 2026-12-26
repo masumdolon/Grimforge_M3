@@ -1,0 +1,1 @@
+Historical material only. Do not upload this folder in routine new chats. Original M1/M2 files are preserved verbatim as historical records, not active instructions. Session summaries are append-only; keep available transcripts separately and label gaps. Large previous releases go in the external backups folder.

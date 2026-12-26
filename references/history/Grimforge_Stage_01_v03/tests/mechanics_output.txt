@@ -1,0 +1,42 @@
+PASS short: exact base contacts to defeat
+PASS medium: exact base contacts to defeat
+PASS large: exact base contacts to defeat
+PASS halberd: exact base contacts to defeat
+PASS chain: exact base contacts to defeat
+PASS unarmed: exact base contacts to defeat
+PASS short: 5 committed attacks empty stamina
+PASS medium: 3 committed attacks empty stamina
+PASS large: 2 committed attacks empty stamina
+PASS Unarmed is exactly twice short-sword attack rate
+PASS Unarmed order is left jab, right cross, left hook, right uppercut
+PASS Attacks cannot cancel into dodge, special, block or light
+PASS Facing is locked through attack and changes only after recovery
+PASS Special starts ready, is consumed, and restores at three defeats
+PASS One enemy cannot recharge a spent special
+PASS Exactly three unblocked enemy hits defeat the player
+PASS Holding block prevents HP loss and spends stamina
+PASS Back attacks bypass guard
+PASS Guard break costs one HP and staggers
+PASS Fresh RMB parry enables an invulnerable instant-kill stab
+PASS Parry spam cannot instantly reopen its timing window
+PASS Dodge follows WASD, not facing, and has invulnerability
+PASS Medium does not knock back; large does
+PASS Large special is a one-contact 100 damage overhead
+PASS Twinblade light has two contacts; default special has 16
+PASS Dual wield contacts keep separate hands and special thrust contacts
+PASS Chain normal reach equals large; damage equals short
+PASS Chain throw can hit a distant target outbound and returning
+PASS Halberd charge damages and displaces several targets
+PASS short fire crescent never grows
+PASS medium fire crescent never grows
+PASS large fire crescent never grows
+PASS Lightning special staggers all foes in the room
+PASS Poison special applies damage over time
+PASS All enemy patterns have requested contact counts
+PASS Every enemy thrust has a longer tell than a slash
+PASS Explicit nine-attacker override is available for stress testing
+PASS Normalized movement has equal diagonal speed
+PASS Pause freezes combat clocks and positions
+PASS Player cannot move outside room boundaries
+
+40/40 mechanics checks passed.

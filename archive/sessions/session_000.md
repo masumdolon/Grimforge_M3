@@ -1,0 +1,2 @@
+# Session 000 — 2026-12-26
+Compared M1 (detailed handoffs/history) and M2 (architect/specialist roles), proposed M3 and explained selective context, role activation, hardware/account limits and versioning. Creator approved preparation of M3 and requested Windows folder-by-folder maintenance guidance. Framework created; no actual source or asset modification. Original M1/M2 text files preserved under archive/original_methods. This is a summary, not a full transcript. Next: restore existing v0.3 release, then creator baseline duel.

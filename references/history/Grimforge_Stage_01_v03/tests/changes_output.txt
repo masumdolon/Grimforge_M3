@@ -1,0 +1,27 @@
+PASS Dual wield light contacts are simultaneous and independently counted
+PASS Dual wield stamina equals medium sword baseline
+PASS Three dual lights empty the stamina bar
+PASS Both dual blades deal their damage in one contact window
+PASS Dual special is a simultaneous two-contact heavy thrust
+PASS Chain light sweeps all directions once per target
+PASS Chain reach and contact damage retain large / short identity
+PASS Chain hook captures only the first enemy on its path
+PASS Hooked enemy is pulled in front of the player and staggered
+PASS A missed hook returns without an invented target or free recharge
+PASS Hook damage and pull damage are independently adjustable
+PASS A hooked enemy killed on contact does not leave a tether lock
+PASS Changing hook tuning cannot alter an already committed action
+PASS Lightning F replaces the selected weapon action
+PASS Lightning wave hits and staggers all nine enemies regardless of distance
+PASS Lightning can be configured for stagger with zero damage
+PASS Lightning cancels enemy attacks but does not cancel player commitment
+PASS Lightning special still consumes charge and stamina
+PASS New ability fields survive tuning export and import
+PASS Previous v0.2 tuning files remain importable with new defaults supplied
+PASS Invalid new ability values are rejected on import
+PASS Camera settings clamp numeric values and discard unknown modes
+PASS Camera-relative movement remains normalized and orthogonal at every yaw
+PASS At a 90 degree camera rotation, rightward input rotates into the correct world axis
+PASS Attachment orientation preserves the exact grip position
+
+25/25 v0.3 checks passed.

@@ -1,0 +1,14 @@
+# Visual direction - v0.3 experimental branch
+
+Earlier approved wide pixel reference remains project history, not the current prototype renderer. The user selected a new elevated-camera dungeon reference with warm lantern light, textured stone, dark iron/bronze and substantial armoured characters. The user explicitly rejected simplified stand-ins and screenshot-cutout animation.
+
+## Current implementation
+Original generated 3D stone chamber, gates, grates, cages, lanterns and separate armoured meshes. Character limbs are articulated with two-bone solving, separate grip-attached weapons and procedural foot supports. Authored attack phases drive body pose, not just weapon rotation. This is still stylized procedural art, not the screenshot's painterly production assets.
+
+Camera defaults: orthographic zoom1.85, elevation43deg,yaw18deg,duel tracking. Zoom/tilt/orbit/pan/exposure/quality/wall-cutaway editable. Graphics sizes640x360,960x540,1280x720. Keep actual reach/damage separate from projected size.
+
+## Acceptance still required
+Check foot contact, hand/grip coherence, body-led anticipation/recovery, heavy weapon weight, enemy readability and multiple view angles on the user's machine. Technical checks do not establish satisfying animation. Do not claim this visual branch is final or exact-reference quality.
+
+## Reuse rules
+Bodies, weapon parts, elemental effects and environment remain separate. Do not extract moving character limbs from screenshots. Do not replace the production Godot architecture based solely on a browser study. A final 3D or pre-rendered-sprite pipeline requires an explicit later decision and proper assets.

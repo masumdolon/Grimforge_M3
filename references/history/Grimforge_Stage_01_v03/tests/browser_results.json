@@ -1,0 +1,91 @@
+{
+  "passed": 16,
+  "total": 16,
+  "browser": "144.0.7559.96",
+  "hostRenderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL 4.5 (Core Profile) Mesa 25.0.7-2)",
+  "localFileOpen": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/Grimforge_v03/Grimforge_Stage_01_v03.html",
+  "errors": [],
+  "networkRequests": [],
+  "results": [
+    {
+      "name": "Standalone HTML initializes WebGL, meshes and shaders",
+      "result": "PASS",
+      "detail": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/Grimforge_v03/Grimforge_Stage_01_v03.html"
+    },
+    {
+      "name": "All 29 build/rune combinations render light and special poses",
+      "result": "PASS",
+      "detail": "29"
+    },
+    {
+      "name": "Mouse never aims; actual WASD input moves and faces",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "WASD remains screen-relative after camera rotation",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Real RMB parry -> LMB finishing stab, with full invulnerability",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "A committed light attack cannot be canceled into a dodge",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Actual F input invokes dual stab, hook/pull and all-enemy shockwave",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Nine individually configured enemy weapons and patterns",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Live balance edits, safe pause and real JSON export/import",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Supplied v0.2 preset imports into the new build",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Camera numeric controls, presets and actual view export/import",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Wheel zoom, middle-drag pan and Shift-middle orbit never attack or aim",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "All three graphics modes render without WebGL errors",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Extreme camera positions preserve simulation state",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Responsive layouts at 1024, 1366 and 1920 widths; deployment visible on office-size screen",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "No runtime script errors or network requests",
+      "result": "PASS",
+      "detail": ""
+    }
+  ]
+}

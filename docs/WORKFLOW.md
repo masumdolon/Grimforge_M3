@@ -1,0 +1,19 @@
+# M3 workflow — operating manual for AI and creator
+
+## Context tiers and token discipline
+Tier 1: AGENTS.md, PROJECT.md, HANDOFF.md every session (aim for roughly 1,050–1,900 words total, flexible). Tier 2: relevant specialist notes, source paths and tests; inspect interfaces and dependencies before editing. Tier 3: archive, rejected references, old releases; open only for a specific question. A ZIP is a transport method, not a guarantee that every model can inspect it or that it costs zero tokens. If unavailable, request exact extracted files. Do not ingest entire archives or repeat code already available. Compact handoff after each milestone; append decision records so summaries do not erase history. Use concise dashboards and role briefs; no fixed token savings claims.
+
+## Source of truth and versioning
+The creator's PC active folder is authoritative. Keep a separate dated backup outside it before edits. Source files define actual implementation and numeric defaults; locked decision records define intent. If conflict exists, report it and get approval if intent changes. PROJECT describes scope, HANDOFF current state, specialist docs details; avoid duplication. Existing browser source layout stays intact; future Godot root contains project.godot only when created with approval. Use actual repo commit ID if Git later adopted; otherwise version plus date/session and optionally checksum. Documentation-only sessions do not change source version. Candidate builds get distinct IDs (e.g. v0.3.1-candidate1); only creator acceptance marks a known-good version. Never label an untested build accepted.
+
+## Start / build / finish
+Read core, verify source version, state capabilities; select roles and inspect files. Translate request, scope changes, preserve locked behavior, get required approvals. Build only authorized scope; run relevant checks; deliver exact changed files and evidence. A full release must include dependencies, source, tests and run instructions; a patch must specify its base, exact relative paths, changes/deletions and tests. If environment cannot run Godot/browser, state not run and give exact manual test. Never claim local PC changes. Keep backups of both candidate and accepted versions when appropriate.
+
+## Handoff and archives
+Update HANDOFF with current version, acceptance state, changed paths, dependencies, evidence, known bugs, active role(s), missing files, next exact step and opening prompt. Update only affected docs; append changelog/decisions/tests. Session record in archive/sessions/session_NNN.md includes user requirements, decisions, rejected ideas, work, tests, outputs and unresolved items. Preserve available original transcript separately; label gaps, do not claim full capture. Do not rewrite prior sessions. If a historical reference is needed, request exact original. Never overwrite the instruction prompt with the handoff state.
+
+## Two computers and several AI models
+Close editors, back up the working root and transfer the latest complete package through an approved method; no assumed sync. One computer/model writes at a time. Check version and paths before applying a patch. Use a separate staging copy for another model's work. Architect integrates after comparing edits and tests. Do not upload workplace-sensitive files, credentials, tokens or unrelated personal files. If account restrictions prohibit an activity or transfer, stop and use an authorized alternative.
+
+## Completion checklist
+Source version confirmed; scope met; existing contracts preserved; changed paths recorded; dependency/asset provenance checked; tests run or explicitly not run; creator test directions provided; handoff updated; backups recoverable. Rollback: close project, keep failed candidate separately, restore complete last known-good snapshot (not a mix of releases), verify version and retest. Git optional later, not required now.

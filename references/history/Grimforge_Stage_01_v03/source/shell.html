@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Grimforge Stage 01: a configurable, offline developer combat sandbox.">
+<title>Grimforge | Stage 01 Combat Sandbox</title>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="brand"><div class="sigil" aria-hidden="true"><span>G</span></div><div><h1>GRIMFORGE</h1><div class="eyebrow">Developer combat sandbox</div></div></div>
+ <div class="header-meta"><span class="version">BUILD 0.3.0 / LANTERN VAULT</span><div class="status-chip"><i></i><span id="global-status">SYSTEM READY</span></div><button class="icon-btn" id="help-btn" aria-label="Open controls and rules">? &nbsp; Field guide</button></div>
+</header>
+<div id="error-box" class="error-box" role="alert"></div>
+<main class="shell">
+ <section class="maincol" aria-label="Combat stage">
+  <div class="section-heading"><h2><span>01 /</span> The Lantern Vault</h2><div class="scene-actions"><button class="icon-btn baseline-launch" id="baseline-btn">Start baseline duel</button><button class="icon-btn" id="pause-btn">Pause [P]</button><button class="icon-btn" id="sound-btn" aria-label="Toggle sound">Sound on</button><button class="icon-btn" id="fullscreen-btn">Expand</button></div></div>
+  <div class="viewport" id="viewport"><canvas id="stage" width="640" height="360" tabindex="0" aria-label="Grimforge combat stage. WASD to move and face, left mouse to attack, right mouse to block or parry, F special, Space dodge.">WebGL is required. Your existing v0.2 file remains unchanged.</canvas></div>
+  <div class="below-stage"><div class="left"><span class="live-label" id="live-status">AWAITING DEPLOYMENT</span><span id="fps">60 FPS</span><span id="pressure-status">0 / 1 ATTACKING</span></div><span>3D / ADJUSTABLE CAMERA</span></div>
+  <div class="readout" aria-label="Live combat statistics">
+   <div class="metric"><label>Vitality</label><strong id="hp-value">3</strong><small>/ 3</small></div>
+   <div class="metric"><label>Stamina</label><strong id="stamina-value">100</strong><small>/ 100</small></div>
+   <div class="metric"><label>Defeated</label><strong id="kills-value">0</strong><small id="kills-total">/ 2</small></div>
+   <div class="metric"><label>Special</label><strong id="special-value" style="font-size:14px">READY</strong><small id="special-detail">[F]</small></div>
+  </div>
+  <div class="control-strip" aria-label="Controls"><div class="control"><span class="key">WASD</span>Move & face</div><div class="control"><span class="key">LMB</span>Light attack</div><div class="control"><span class="key">RMB</span>Block / parry</div><div class="control"><span class="key">F</span>Special</div><div class="control"><span class="key">SPACE</span>Dodge</div><div class="control"><span class="key">R</span>Restart</div></div>
+  <p class="hint-line"><b>Commit to the strike.</b> Mouse position never aims. WASD follows the camera. A timed parry opens an invulnerable finishing stab.</p>
+ </section>
+ <aside class="inspector" aria-label="Developer settings">
+  <div class="inspector-head"><h2>Encounter setup <i class="dirty-dot" id="dirty-dot" title="Changes apply on deployment"></i></h2><span class="small-badge">DEV MODE</span></div>
+  <div class="tabs" role="tablist"><button class="tab" role="tab" id="tab-loadout" aria-controls="panel-loadout" aria-selected="true" data-tab="loadout">Loadout</button><button class="tab" role="tab" id="tab-enemies" aria-controls="panel-enemies" aria-selected="false" data-tab="enemies">Enemies</button><button class="tab" role="tab" id="tab-balance" aria-controls="panel-balance" aria-selected="false" data-tab="balance">Balance</button><button class="tab" role="tab" id="tab-tools" aria-controls="panel-tools" aria-selected="false" data-tab="tools">Dev tools</button><button class="tab" role="tab" id="tab-camera" aria-controls="panel-camera" aria-selected="false" data-tab="camera">Camera</button></div>
+  <div class="panel-scroll">
+   <div class="panel active" role="tabpanel" id="panel-loadout" aria-labelledby="tab-loadout">
+    <div class="field"><label for="weapon">Weapon build</label><div class="select-wrap"><select id="weapon"><option value="short">Short sword</option><option value="medium" selected>Medium sword</option><option value="large">Large sword / two-handed</option><option value="halberd">Halberd / long handle</option><option value="twinblade">Twinblade / dual-ended</option><option value="chain">Chain blade / retracting</option><option value="power">Power stance / dual swords</option><option value="unarmed">Unarmed / four-hit boxing</option></select></div></div>
+    <div class="composition" id="composition">Medium blade &nbsp; / &nbsp; Regular grip</div>
+    <div class="weapon-preview"><canvas id="weapon-preview" width="240" height="76" aria-label="Selected weapon preview"></canvas></div>
+    <div class="field"><label for="element">Elemental rune</label><div class="select-wrap"><select id="element"><option value="steel">None / physical</option><option value="fire">Fire / travelling crescent</option><option value="lightning">Lightning / chain discharge</option><option value="poison">Poison / damage over time</option></select></div></div>
+    <div class="stat-grid"><div class="stat-box"><strong id="damage-stat">34</strong><span>Damage / hit</span></div><div class="stat-box"><strong id="reach-stat">39</strong><span>Reach / px</span></div><div class="stat-box"><strong id="cost-stat">33.3</strong><span>Stamina</span></div></div>
+    <div class="ability-box"><div class="ability-title"><span id="ability-name">Piercing thrust</span><span class="key">F</span></div><p id="ability-description">A deep forward lunge and piercing stab.</p></div>
+    <p class="note" id="rune-note">Starts ready. After use, defeat three enemies to recharge. Runes enhance the special; ordinary strikes retain base damage.</p>
+   </div>
+   <div class="panel" role="tabpanel" id="panel-enemies" aria-labelledby="tab-enemies">
+    <div class="count-row"><label class="field-label" for="enemy-count" style="margin:0">Enemy count</label><output id="enemy-count-value" for="enemy-count">01</output></div>
+    <input type="range" min="1" max="9" step="1" value="1" id="enemy-count"><div class="range-labels"><span>01 / DUEL</span><span>09 / SURROUNDED</span></div>
+    <div class="preset-row"><button id="mixed-preset">Mixed weapons</button><button id="duel-preset">Parry practice</button></div>
+    <div class="column-labels"><span>#</span><span>WEAPON</span><span>PATTERN</span></div><div id="enemy-list" class="enemy-list" style="margin-top:3px"></div>
+    <p class="note">100 HP each. By default, up to two enemies attack together (three with 7-9 living foes). Others circle at a distance. Thrusts have longer tells. Change pressure in Balance.</p>
+   </div>
+   <div class="panel" role="tabpanel" id="panel-balance" aria-labelledby="tab-balance">
+    <div class="balance-intro"><strong>Combat balance lab</strong><span class="dev-tag" id="balance-state">BALANCED BASELINE</span><p>Opening this tab pauses combat. Changes apply to new actions; existing attacks finish unchanged. Use Resume combat to return to the stage.</p><button class="secondary" id="balance-resume">Resume combat</button></div>
+    <div class="field-label">Enemy pressure preset</div><div class="preset-row pressure-presets"><button id="preset-gentle">Gentler</button><button id="preset-balanced">Balanced</button><button id="preset-intense">Intense</button></div>
+    <p class="note">Pressure presets change enemy behavior only. They do not reset your weapon or defense tuning.</p>
+    <div class="balance-io"><button class="secondary" id="export-balance">Export tuning</button><button class="secondary" id="import-balance">Import tuning</button></div><input type="file" id="balance-file" accept=".json,application/json" hidden>
+    <p class="note" id="save-status" role="status">Export a JSON backup to keep your settings.</p><p class="balance-message" id="balance-message" role="status"></p>
+    <details class="tuning-group" open><summary>Enemy pressure &amp; timing</summary><p class="note">Auto cap: 1 in a duel, 2 with 2-6 foes, 3 with 7-9. Lowering a cap never cancels an attack already started.</p><div id="enemy-tuning"></div></details>
+    <details class="tuning-group"><summary>Defense &amp; stamina</summary><p class="note">Three damaging hits still defeat you. Stamina never regenerates while attacking or blocking.</p><div id="defense-tuning"></div></details>
+    <details class="tuning-group"><summary>Individual weapon tuning</summary>
+     <div class="field" style="margin-top:12px"><label for="tune-weapon">Tune weapon / does not equip</label><div class="select-wrap"><select id="tune-weapon"></select></div></div>
+     <div id="weapon-summary" class="balance-summary"></div><div id="weapon-tuning"></div><button class="secondary" id="reset-weapon">Restore this weapon baseline</button>
+     <p class="note">Timing controls change light attacks. Specials keep their unique timing; their damage and stamina are separate controls. Reach also adjusts blade visuals.</p>
+    </details>
+    <details class="tuning-group"><summary>Elemental effects</summary><div id="rune-tuning"></div><p class="note">At 1x: fire bonus is 20 / 30 / 40 by blade size; lightning pulses for 15 to all living enemies and staggers them; poison adds 21 over 3s. Fire size stays constant in flight.</p></details>
+    <details class="tuning-group"><summary>Hook, pull &amp; shockwave</summary><div id="ability-tuning"></div><p class="note">Hook hits the first target on the throw path. Pull damage and stagger apply on arrival. Lightning affects every living enemy in this room.</p></details><button class="secondary" id="reset-balance">Restore all balanced values</button>
+   </div>
+   <div class="panel" role="tabpanel" id="panel-tools" aria-labelledby="tab-tools">
+    <div class="field-label">Live diagnostics</div>
+    <label class="toggle">Attack and body hitboxes<input id="opt-hitboxes" type="checkbox"></label>
+    <label class="toggle">Telegraph guides<input id="opt-telegraphs" type="checkbox" checked></label>
+    <label class="toggle">Impact camera shake<input id="opt-shake" type="checkbox" checked></label>
+    <div class="small-section">TRAINING OVERRIDES <span class="dev-tag">/ NOT BASE RULES</span></div>
+    <label class="toggle"><span>Invulnerable player<small>Records no incoming damage.</small></span><input id="opt-god" type="checkbox"></label>
+    <label class="toggle">Unlimited stamina<input id="opt-infinite" type="checkbox"></label>
+    <label class="toggle"><span>Passive targets<small>For animation and damage checks.</small></span><input id="opt-passive" type="checkbox"></label>
+    <div class="field" style="margin-top:12px"><label for="speed">Simulation speed</label><div class="select-wrap"><select id="speed"><option value="1">1.0x / real time</option><option value="0.75">0.75x / study</option><option value="0.5">0.5x / slow motion</option></select></div></div>
+    <div class="field"><label for="twin-contacts">Twinblade special contact count</label><div class="select-wrap"><select id="twin-contacts"><option value="16">16 total / 8 per rotation</option><option value="8">8 total / 4 per rotation</option></select></div></div>
+    <button class="secondary" id="refill-btn">Refill vitality, stamina & special</button><button class="secondary" id="report-btn">Export session report (.json)</button><p class="note">Toggles apply immediately. Loadout and enemy changes apply on deployment. No account, downloads or online services are required after opening this file.</p>
+   </div>
+   <div class="panel" role="tabpanel" id="panel-camera" aria-labelledby="tab-camera">
+    <div class="field-label">Director controls</div><p class="note">This is a real rotatable 3D view. Camera settings change presentation, not reach or damage. WASD remains screen-relative.</p>
+    <div class="preset-row"><button id="camera-reference">Reference view</button><button id="camera-close">Close duel</button><button id="camera-overhead">Overview</button></div>
+    <div id="camera-tuning"></div>
+    <div class="field"><label for="camera-mode">Tracking</label><div class="select-wrap"><select id="camera-mode"><option value="duel">Player + nearest enemy</option><option value="player">Follow player</option><option value="arena">Fixed room center</option></select></div></div>
+    <div class="field"><label for="camera-quality">Graphics quality</label><div class="select-wrap"><select id="camera-quality"><option value="low">Low / 640 x 360 / no shadows</option><option value="medium">Standard / 960 x 540 / shadows</option><option value="high">High / 1280 x 720 / shadows</option></select></div></div>
+    <label class="toggle">Hide near walls<input id="camera-cutaway" type="checkbox" checked></label>
+    <p class="note">Wheel: zoom. Middle-drag: pan. Shift + middle-drag: rotate and tilt. None of these inputs aim the weapon.</p>
+    <button class="secondary" id="camera-reset">Reset camera &amp; pan</button><div class="balance-io"><button class="secondary" id="camera-export">Export view</button><button class="secondary" id="camera-import">Import view</button></div><input type="file" id="camera-file" accept=".json,application/json" hidden><p class="note" id="camera-status" role="status"></p>
+    <p class="note">Original modeled study inspired by your reference, not final painterly production assets. Low quality is available for the office laptop.</p>
+   </div>
+  </div>
+  <div class="inspector-footer"><button class="primary" id="deploy-btn">DEPLOY ENCOUNTER <span>ENTER &#8629;</span></button><div class="footer-note" id="deploy-note">Loadout and enemies reset on deployment.</div></div>
+ </aside>
+</main>
+<footer class="footerbar"><span>GRIMFORGE / STAGE 01 &nbsp; &#183; &nbsp; COMBAT BEFORE COMPLEXITY</span><span>Browser study &#183; Godot remains the production foundation</span></footer>
+<div class="help-backdrop" id="help" role="dialog" aria-modal="true" aria-labelledby="help-title"><div class="help-card"><button class="icon-btn close-help" id="close-help" aria-label="Close field guide">Close &#10005;</button><div class="eyebrow">Grimforge / Field guide</div><h2 id="help-title">Read the tell. Commit.</h2><p>Build a loadout, give each enemy a weapon and pattern, then deploy. These are provisional combat numbers for hands-on testing, not final balancing.</p>
+<table><tr><td>W A S D</td><td>Move and face. Diagonal directions are supported. The last direction is kept when you stop.</td></tr><tr><td>LMB</td><td>Light attack. Hold for consecutive attacks after each full recovery. After a parry, press for a finishing stab.</td></tr><tr><td>RMB</td><td>Hold to block in front. By default, the first 200 ms of a fresh press can parry. Repeated parry attempts have a 560 ms cooldown.</td></tr><tr><td>F</td><td>Weapon special. Ready at the start; defeat three enemies after use to refill.</td></tr><tr><td>SPACE</td><td>Dodge in the held WASD direction, or your last facing direction. Costs 15 stamina by default.</td></tr><tr><td>R / ENTER</td><td>Restart / deploy the current configuration.</td></tr><tr><td>P / ESC</td><td>Pause or resume. Clicking outside the browser also pauses an active encounter.</td></tr></table>
+<h3>Balance lab</h3><p>Use Start baseline duel for a medium physical sword versus one single-slash foe, with all balanced defaults and no training overrides. The Balance tab pauses safely, provides enemy / defense / weapon controls, and exports or imports tuning JSON. Running actions keep their original timing and damage. Lowering the attacker cap waits for committed combos to finish.</p><h3>Combat contract</h3><p>Three unblocked, non-invulnerable enemy hits defeat the player. A normal short, medium or large blade defeats an enemy in five, three or two contacts respectively. Large blades push enemies; medium blades do not. All attacks and dodges commit through recovery: you cannot cancel them into another action. Facing is locked during attacks.</p>
+<h3>Defense</h3><p>Guard covers a 142&#176; frontal cone and spends 18 stamina per blocked strike by default. Insufficient stamina causes a guard break and one HP damage. Parry opens the target for two seconds. The finishing stab requires proximity, costs 10 stamina and protects you from every enemy for the full animation. A 320 ms protection period follows a normal hit by default, preventing near-simultaneous impacts from removing all three HP.</p>
+<h3>Camera</h3><p>Use Camera to adjust zoom, pitch, rotation, horizontal and depth pan, tracking, exposure and quality. Wheel zooms; middle-drag pans; Shift + middle-drag orbits. Reference view restores the default framing. Camera export/import is separate from balance export/import.</p><h3>Updated weapons</h3><p>Dual wield light attacks hit with both blades simultaneously and use medium-sword stamina by default. F delivers two heavy thrust contacts. Chain light attacks sweep once around the player; F hooks the first enemy, draws it in, and deals pull damage and stagger on arrival.</p><h3>Equipment and runes</h3><p>Each build has a distinct blade, grip, animation and reach. Normal unarmed attacks cycle left jab &#8594; right cross &#8594; left hook &#8594; right uppercut, at twice the short-sword attack rate. Its provisional special adds elbow, knee and kick. Fire adds a fixed-size travelling crescent to the special; larger blades launch larger crescents, but none grow in flight. Lightning replaces F with a room-wide stagger shockwave; poison applies damage over time to special contacts.</p>
+<p class="notice">Developer defaults: unarmed damage is 17; twinblade special is two rotations with eight contacts each, sharing a total 100-damage budget. Switching to eight total contacts preserves that budget. Fire and poison enhance the build special. Lightning replaces it with a room-wide shockwave. An encounter with fewer than three foes cannot recharge its spent special without a restart or the explicit developer refill.</p>
+</div></div>
+<script>window.addEventListener("error",function(e){var b=document.getElementById("error-box");if(b){b.style.display="block";b.textContent="Prototype error: "+e.message;}});</script><script>/*__DATA__*/</script><script>/*__TUNING__*/</script><script>/*__SIM__*/</script><script>/*__GPU__*/</script><script>/*__GEOMETRY__*/</script><script>/*__ROOM__*/</script><script>/*__RIG__*/</script><script>/*__RENDER__*/</script><script>/*__APP__*/</script><script>/*__TUNING_UI__*/</script><script>/*__CAMERA_UI__*/</script>
+</body></html>

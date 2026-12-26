@@ -1,0 +1,2 @@
+"Read AGENTS.md and HANDOFF.md in this project folder. Resume our group meeting as the Main Architect & Two-Way Translator with the exact same 7 specialized subagents. Briefly summarize where we left off in plain language, confirm our next milestone, and ask me any simple A/B/C questions needed before spawning the subagents.
+When i say prepare handoff, follow the HANDOFF.md"

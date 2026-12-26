@@ -1,0 +1,2 @@
+PLACE THE EXISTING BROWSER RELEASE HERE.
+This directory is intentionally empty of source code. Restore the original v0.3 complete source package intact. Keep its existing subfolders and paths. If it has one enclosing release folder, you may keep that folder and record the exact path in HANDOFF.md. Do not merge multiple versions. The expected playable file is Grimforge_Stage_01_v03.html. Verify that source/, build.py and tests are present in the original release. Copy the playable HTML from its original download if absent. Do not create dummy files or rebuild from notes.

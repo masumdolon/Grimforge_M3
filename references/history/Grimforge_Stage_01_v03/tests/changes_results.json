@@ -1,0 +1,106 @@
+{
+  "passed": 25,
+  "total": 25,
+  "results": [
+    {
+      "name": "Dual wield light contacts are simultaneous and independently counted",
+      "result": "PASS"
+    },
+    {
+      "name": "Dual wield stamina equals medium sword baseline",
+      "result": "PASS"
+    },
+    {
+      "name": "Three dual lights empty the stamina bar",
+      "result": "PASS"
+    },
+    {
+      "name": "Both dual blades deal their damage in one contact window",
+      "result": "PASS"
+    },
+    {
+      "name": "Dual special is a simultaneous two-contact heavy thrust",
+      "result": "PASS"
+    },
+    {
+      "name": "Chain light sweeps all directions once per target",
+      "result": "PASS"
+    },
+    {
+      "name": "Chain reach and contact damage retain large / short identity",
+      "result": "PASS"
+    },
+    {
+      "name": "Chain hook captures only the first enemy on its path",
+      "result": "PASS"
+    },
+    {
+      "name": "Hooked enemy is pulled in front of the player and staggered",
+      "result": "PASS"
+    },
+    {
+      "name": "A missed hook returns without an invented target or free recharge",
+      "result": "PASS"
+    },
+    {
+      "name": "Hook damage and pull damage are independently adjustable",
+      "result": "PASS"
+    },
+    {
+      "name": "A hooked enemy killed on contact does not leave a tether lock",
+      "result": "PASS"
+    },
+    {
+      "name": "Changing hook tuning cannot alter an already committed action",
+      "result": "PASS"
+    },
+    {
+      "name": "Lightning F replaces the selected weapon action",
+      "result": "PASS"
+    },
+    {
+      "name": "Lightning wave hits and staggers all nine enemies regardless of distance",
+      "result": "PASS"
+    },
+    {
+      "name": "Lightning can be configured for stagger with zero damage",
+      "result": "PASS"
+    },
+    {
+      "name": "Lightning cancels enemy attacks but does not cancel player commitment",
+      "result": "PASS"
+    },
+    {
+      "name": "Lightning special still consumes charge and stamina",
+      "result": "PASS"
+    },
+    {
+      "name": "New ability fields survive tuning export and import",
+      "result": "PASS"
+    },
+    {
+      "name": "Previous v0.2 tuning files remain importable with new defaults supplied",
+      "result": "PASS"
+    },
+    {
+      "name": "Invalid new ability values are rejected on import",
+      "result": "PASS"
+    },
+    {
+      "name": "Camera settings clamp numeric values and discard unknown modes",
+      "result": "PASS"
+    },
+    {
+      "name": "Camera-relative movement remains normalized and orthogonal at every yaw",
+      "result": "PASS"
+    },
+    {
+      "name": "At a 90 degree camera rotation, rightward input rotates into the correct world axis",
+      "result": "PASS"
+    },
+    {
+      "name": "Attachment orientation preserves the exact grip position",
+      "result": "PASS"
+    }
+  ]
+}

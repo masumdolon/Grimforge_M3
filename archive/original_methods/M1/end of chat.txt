@@ -1,0 +1,25 @@
+Prepare a complete project handoff so I can continue development in another chat or AI model without losing context.
+
+Create or update the following downloadable Markdown files:
+
+- **PROJECT.md** — Project objectives, requirements, confirmed decisions and development approach.
+- **ART_STYLE.md** — Current visual direction, asset specifications, animation standards and visual references.
+- **SYSTEMS.md** — Technical architecture, implemented mechanics, scripts, dependencies and system connections.
+- **PROGRESS.md** — Completed tasks, tested features, unfinished work, known issues and the exact next development step.
+- **CONVERSATION.md** — Complete conversation history, including all my prompts, your full responses and a list of generated files, images and videos.
+
+Requirements:
+
+- Preserve all previously confirmed decisions unless explicitly changed.
+- Clearly distinguish implemented, tested, planned and proposed features.
+- Include unresolved errors, failed attempts and their causes.
+- Preserve important code, file paths, configurations and technical instructions.
+- Follow my original project collaboration instructions.
+- Do not invent missing information or claim untested features are working.
+- Keep the four primary reference files concise to minimize future token consumption.
+- Preserve relevant generated assets and the latest versions of scripts.
+- Clearly identify any files or conversation content that cannot be recovered.
+
+Package everything into a single downloadable ZIP file, with the Markdown files also available for individual download.
+
+Include a continuation prompt for starting the next chat.

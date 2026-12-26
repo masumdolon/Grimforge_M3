@@ -1,0 +1,127 @@
+{
+  "project": "Grimforge",
+  "schema": "grimforge-balance-v2",
+  "version": 1,
+  "build": "0.2.0",
+  "balance": {
+    "enemy": {
+      "maxAttackers": 0,
+      "telegraph": 1,
+      "recoveryMin": 1.2,
+      "recoveryMax": 2,
+      "startGap": 0.32,
+      "moveSpeed": 1,
+      "holdDistance": 84,
+      "trackingLock": 0.24
+    },
+    "defense": {
+      "parryWindow": 0.2,
+      "blockCost": 18,
+      "dodgeCost": 15,
+      "regen": 38,
+      "regenDelay": 0.35,
+      "hitGrace": 0.32
+    },
+    "runes": {
+      "power": 1
+    },
+    "weapons": {
+      "short": {
+        "damage": 20,
+        "reach": 29,
+        "cost": 20,
+        "wind": 0.15,
+        "active": 0.1,
+        "recovery": 0.23,
+        "knockback": 0,
+        "stagger": 0,
+        "specialCost": 30,
+        "specialScale": 1
+      },
+      "medium": {
+        "damage": 34,
+        "reach": 39,
+        "cost": 33.333333333333336,
+        "wind": 0.25,
+        "active": 0.1,
+        "recovery": 0.33,
+        "knockback": 0,
+        "stagger": 0,
+        "specialCost": 40,
+        "specialScale": 1
+      },
+      "large": {
+        "damage": 50,
+        "reach": 53,
+        "cost": 50,
+        "wind": 0.48,
+        "active": 0.12,
+        "recovery": 0.44,
+        "knockback": 22,
+        "stagger": 0.26,
+        "specialCost": 60,
+        "specialScale": 1
+      },
+      "halberd": {
+        "damage": 34,
+        "reach": 64,
+        "cost": 40,
+        "wind": 0.36,
+        "active": 0.12,
+        "recovery": 0.48,
+        "knockback": 0,
+        "stagger": 0,
+        "specialCost": 50,
+        "specialScale": 1
+      },
+      "twinblade": {
+        "damage": 20,
+        "reach": 44,
+        "cost": 40,
+        "wind": 0.3,
+        "active": 0.1,
+        "recovery": 0.34,
+        "knockback": 0,
+        "stagger": 0,
+        "specialCost": 60,
+        "specialScale": 1
+      },
+      "chain": {
+        "damage": 20,
+        "reach": 53,
+        "cost": 24,
+        "wind": 0.28,
+        "active": 0.1,
+        "recovery": 0.46,
+        "knockback": 0,
+        "stagger": 0,
+        "specialCost": 35,
+        "specialScale": 1
+      },
+      "power": {
+        "damage": 20,
+        "reach": 30,
+        "cost": 40,
+        "wind": 0.16,
+        "active": 0.1,
+        "recovery": 0.25,
+        "knockback": 0,
+        "stagger": 0,
+        "specialCost": 35,
+        "specialScale": 1
+      },
+      "unarmed": {
+        "damage": 17,
+        "reach": 19,
+        "cost": 10,
+        "wind": 0.075,
+        "active": 0.055,
+        "recovery": 0.11,
+        "knockback": 0,
+        "stagger": 0,
+        "specialCost": 30,
+        "specialScale": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "project": "Grimforge",
+  "schema": "grimforge-camera-v1",
+  "camera": {
+    "zoom": 1.85,
+    "pitch": 43,
+    "yaw": 18,
+    "panX": 0,
+    "panY": 0,
+    "mode": "duel",
+    "quality": "low",
+    "cutaway": true,
+    "exposure": 1.12
+  }
+}

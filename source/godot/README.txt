@@ -1,0 +1,1 @@
+Reserved for a future approved Godot implementation. No project.godot or production scripts have been created here. When authorized, create the Godot project here and keep runtime assets inside its actual resource paths. Do not delete or convert the browser release automatically.

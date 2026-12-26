@@ -1,0 +1,17 @@
+PASS Standalone HTML initializes WebGL, meshes and shaders
+PASS All 29 build/rune combinations render light and special poses
+PASS Mouse never aims; actual WASD input moves and faces
+PASS WASD remains screen-relative after camera rotation
+PASS Real RMB parry -> LMB finishing stab, with full invulnerability
+PASS A committed light attack cannot be canceled into a dodge
+PASS Actual F input invokes dual stab, hook/pull and all-enemy shockwave
+PASS Nine individually configured enemy weapons and patterns
+PASS Live balance edits, safe pause and real JSON export/import
+PASS Supplied v0.2 preset imports into the new build
+PASS Camera numeric controls, presets and actual view export/import
+PASS Wheel zoom, middle-drag pan and Shift-middle orbit never attack or aim
+PASS All three graphics modes render without WebGL errors
+PASS Extreme camera positions preserve simulation state
+PASS Responsive layouts at 1024, 1366 and 1920 widths; deployment visible on office-size screen
+PASS No runtime script errors or network requests
+16/16 browser groups passed

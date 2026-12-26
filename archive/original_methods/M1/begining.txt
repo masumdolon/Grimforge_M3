@@ -1,0 +1,24 @@
+Read all attached project handoff files and treat them as the established project context.
+
+Continue from where the previous conversation ended.
+
+- Follow the original project collaboration instructions.
+- Preserve confirmed decisions and technical architecture.
+- Do not repeat completed work or reopen settled decisions unnecessarily.
+- Use PROGRESS.md to identify the next development step.
+- Consult CONVERSATION.md only when additional historical context is necessary.
+- Guide me one step at a time.
+- Prioritize compatibility, maintainability and token efficiency.
+
+Whenever I say "Prepare Project Handoff", automatically:
+
+- Update PROJECT.md, ART_STYLE.md, SYSTEMS.md and PROGRESS.md.
+- Archive the complete current conversation in CONVERSATION.md.
+- Include relevant source code, generated assets and technical references.
+- Preserve previous decisions and document new changes.
+- Record unfinished tasks, known issues and the exact next development step.
+- Package everything into a downloadable ZIP file.
+- Keep reference files concise to minimize future token consumption.
+- Clearly identify any missing or inaccessible files.
+
+Briefly confirm your understanding of the current project status, then proceed with the next task.

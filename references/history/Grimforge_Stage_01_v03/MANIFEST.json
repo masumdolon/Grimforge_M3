@@ -1,0 +1,225 @@
+{
+  "build": "0.3.0",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 1438,
+      "sha256": "22450b1b9c4eb512f8c50858fbde4c1f77b68f5e3f992682712462ed72a73ae6"
+    },
+    {
+      "path": "Grimforge_Stage_01_v03.html",
+      "bytes": 149675,
+      "sha256": "0bd2a3e646e31914775d80ca2169eef957408623e145bc0471ec2d5bc3fd62d6"
+    },
+    {
+      "path": "QUICK_START.md",
+      "bytes": 1118,
+      "sha256": "cff0c007ee0b4df6ebe78d690436c47ee4e26936898ee2439c61067d8c95866f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6821,
+      "sha256": "c71e1fe04322eba6658908490420965c70c2fb128ecd160a4157451662cb73cf"
+    },
+    {
+      "path": "TEST_REPORT.md",
+      "bytes": 4250,
+      "sha256": "c7793a9312a40bb3000e8369fba605cc24ef3193217d1f0e08a8bec136c765eb"
+    },
+    {
+      "path": "build.py",
+      "bytes": 661,
+      "sha256": "e7221576a80a768622c9af6eff7eb2feab3a7cf522cb6407e599f669395607e4"
+    },
+    {
+      "path": "notes/ART_STYLE.md",
+      "bytes": 1653,
+      "sha256": "1e5093295450dc688831bcb83f2e0e59748e8f8835d39e852bce407896aed196"
+    },
+    {
+      "path": "notes/PROGRESS.md",
+      "bytes": 3151,
+      "sha256": "c79faeceb29437c4924ae0979f70e56babc63283ceaaed7d43fe9fa4f46be457"
+    },
+    {
+      "path": "notes/PROJECT.md",
+      "bytes": 2578,
+      "sha256": "95fc00b7dfea92404b5db4df4d4b74bbb898729694f2a9a315e28b848791db1c"
+    },
+    {
+      "path": "notes/SYSTEMS.md",
+      "bytes": 2086,
+      "sha256": "f1a2b3a758b95276f030fb0252511c1b7363c68d8f772728ee400a32a6d251c0"
+    },
+    {
+      "path": "notes/TECHNICAL_REFERENCES.md",
+      "bytes": 804,
+      "sha256": "13fa196e89b1d0657ba71f48285d8d149f3f612d2436dae37c1e4aab29863cd4"
+    },
+    {
+      "path": "notes/project_collaboration_prompt.md",
+      "bytes": 5477,
+      "sha256": "aa3cc86ddc254c146351c0db005bc7a1eee8c747b030c3e268859c348d6b9359"
+    },
+    {
+      "path": "presets/Grimforge_v02_Balanced.json",
+      "bytes": 2668,
+      "sha256": "c41808d5b7b2fddf3754577a5bb611e5ee9e308c922bf8bf01e39e17b9292a2a"
+    },
+    {
+      "path": "presets/Grimforge_v03_Balanced.json",
+      "bytes": 2870,
+      "sha256": "ef1e9a374ee7846f586f180deae3021f91806bb01f71b4096d555236d8dcd3b4"
+    },
+    {
+      "path": "presets/Grimforge_v03_Camera.json",
+      "bytes": 249,
+      "sha256": "1a9e945a68eb3074d445ccca81521377cf675b711e9b60c78f0d1176745b8450"
+    },
+    {
+      "path": "presets/Grimforge_v03_Low_Graphics.json",
+      "bytes": 246,
+      "sha256": "cc2ed053e9573d6c7b76806db85c61eae047a335a134d9bb7574c23b76a9701e"
+    },
+    {
+      "path": "reference/README.md",
+      "bytes": 373,
+      "sha256": "410688402715a2cc617f1089137d567a5acf25d239072b4c7d5d4d865289ea22"
+    },
+    {
+      "path": "reference/User_Dungeon_Reference.webp",
+      "bytes": 25468,
+      "sha256": "26fffe88feac7ebb5208e9b82ef0af4a2d990f28d71e1a516d5cbd0702c67bf9"
+    },
+    {
+      "path": "source/app.css",
+      "bytes": 15883,
+      "sha256": "696445a70d6030896b3dbb3a7a5141d210c94c1163fc7ab56ff5d3ce9c6fa0f0"
+    },
+    {
+      "path": "source/app.js",
+      "bytes": 17202,
+      "sha256": "71ab63861343546a2d3ff7f46fab3e9d7b66150f83204192a535eedfa7b0f244"
+    },
+    {
+      "path": "source/camera_ui.js",
+      "bytes": 4127,
+      "sha256": "6c9659e2f6198cb081ac60eb44c07a0cab734310d98b2d01210e43c39f6abd65"
+    },
+    {
+      "path": "source/data.js",
+      "bytes": 7553,
+      "sha256": "71ea9251fd17c13a3e147622c684fc38d575ab9eb8a3ff3df6a124dd8e3a1dc8"
+    },
+    {
+      "path": "source/geometry.js",
+      "bytes": 5908,
+      "sha256": "7581e6ac756ce88bbcdbf1cc271b3984b995812f2c78c0aa1287112ff2181032"
+    },
+    {
+      "path": "source/gpu.js",
+      "bytes": 10097,
+      "sha256": "bd157d76318bcdc9018c207e497c43007d1c94f8c8a585e9f33363ab500e6527"
+    },
+    {
+      "path": "source/renderer.js",
+      "bytes": 14338,
+      "sha256": "17ae5e13d04bf30385500a6df80b7f328d37a0b4e97a5c9e2da12d11b6c72a49"
+    },
+    {
+      "path": "source/rig.js",
+      "bytes": 11317,
+      "sha256": "a35d02dfe14730c74dd247f90bd3cdfe0210d47fe2cfe2fa7b3b52dfb0315861"
+    },
+    {
+      "path": "source/room.js",
+      "bytes": 6933,
+      "sha256": "ca167c99d7c2b225e98b6d6ea9250d0e304e2d47e8282be03f90aba25350d919"
+    },
+    {
+      "path": "source/shell.html",
+      "bytes": 18644,
+      "sha256": "2ec914c3fa27b1ad9ad3130d824ed6d8b94c6e4cf1ccf423aedb99234fe48b7a"
+    },
+    {
+      "path": "source/simulation.js",
+      "bytes": 22730,
+      "sha256": "e703b423861fa392cf36a5ec168aec317a677568781eb18d10c7d7a5324d2abb"
+    },
+    {
+      "path": "source/tuning.js",
+      "bytes": 6143,
+      "sha256": "704377e3056c3a3f5e46723992419ee2be34ccf6c85b39977f3980b3e2c0b574"
+    },
+    {
+      "path": "source/tuning_ui.js",
+      "bytes": 8957,
+      "sha256": "4727a4806438b3ba03b302f6aad1e128acd6c51e7758685b2d014cfe99f244e7"
+    },
+    {
+      "path": "tests/balance_output.txt",
+      "bytes": 2751,
+      "sha256": "683a5f9213bc2c24a02131e708c29c8f3f21bd608a00bd587198bc7c31e7024e"
+    },
+    {
+      "path": "tests/balance_results.json",
+      "bytes": 5173,
+      "sha256": "f7247a92eca7412516298f58179c990136232f061b2123d37d8332f539089bcf"
+    },
+    {
+      "path": "tests/balance_test.cjs",
+      "bytes": 11039,
+      "sha256": "4e7fc6f9d46aaf36b5a49e2fc606d1ac6fe569610fe5ddd10e1edabafa928acc"
+    },
+    {
+      "path": "tests/browser_output.txt",
+      "bytes": 1053,
+      "sha256": "86e2ba2ec913f7157f454c52f58326c64bc66505b89dd6f70d1c8b85f7ebb20b"
+    },
+    {
+      "path": "tests/browser_results.json",
+      "bytes": 2581,
+      "sha256": "91aa527919718ec76bce2e75fc7211891f176e19bb314ba07fdbcb0bdae0bd9b"
+    },
+    {
+      "path": "tests/browser_v03.py",
+      "bytes": 13136,
+      "sha256": "1301f56212d3355041398fa725233709d8d6ef4a0fcb0f4ffc4d6b63ccec24cc"
+    },
+    {
+      "path": "tests/changes_output.txt",
+      "bytes": 1643,
+      "sha256": "cbbb3fa58bf93ec1282c3fd087433e909ef20dcddd561bceb38013375979ca94"
+    },
+    {
+      "path": "tests/changes_results.json",
+      "bytes": 2868,
+      "sha256": "b5b4e3eebe46989641f2660fc3cf1a9d7c5c52c7dc670bacdef649bffd843942"
+    },
+    {
+      "path": "tests/changes_test.cjs",
+      "bytes": 7430,
+      "sha256": "edcac57b5243d9a0f819a82243c6dd4d05a83bebce37bcf3750ea7f9018b492c"
+    },
+    {
+      "path": "tests/desktop_view.png",
+      "bytes": 705034,
+      "sha256": "b9c6dd4f509184abbf63e17c312d40978a80004a9eaba6a78654d1458e729058"
+    },
+    {
+      "path": "tests/mechanics_output.txt",
+      "bytes": 2120,
+      "sha256": "bd7553710b421558029275fb1f4cefad8f5d89aae0e1b36866b0468b62801b1a"
+    },
+    {
+      "path": "tests/mechanics_results.json",
+      "bytes": 4060,
+      "sha256": "6840f60080b377483ebcbbe3a1ddf36a4d5f57168e13badeaa223fc3921e5ef7"
+    },
+    {
+      "path": "tests/simulation_test.cjs",
+      "bytes": 9616,
+      "sha256": "7afdab4e38e2fd1786a5cd3bdef0fe7cdb500d968f4d199d6aeca571b35c8efc"
+    }
+  ]
+}

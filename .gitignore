@@ -1,0 +1,13 @@
+﻿# Zip files
+*.zip
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Windows & VS Code
+Thumbs.db
+.DS_Store
+.vscode/

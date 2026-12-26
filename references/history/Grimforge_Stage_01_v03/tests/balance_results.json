@@ -1,0 +1,206 @@
+{
+  "passed": 50,
+  "total": 50,
+  "results": [
+    {
+      "name": "Auto attack cap: 1 foes -> 1",
+      "result": "PASS"
+    },
+    {
+      "name": "Auto attack cap: 2 foes -> 2",
+      "result": "PASS"
+    },
+    {
+      "name": "Auto attack cap: 3 foes -> 2",
+      "result": "PASS"
+    },
+    {
+      "name": "Auto attack cap: 4 foes -> 2",
+      "result": "PASS"
+    },
+    {
+      "name": "Auto attack cap: 6 foes -> 2",
+      "result": "PASS"
+    },
+    {
+      "name": "Auto attack cap: 7 foes -> 3",
+      "result": "PASS"
+    },
+    {
+      "name": "Auto attack cap: 9 foes -> 3",
+      "result": "PASS"
+    },
+    {
+      "name": "Natural AI honors cap with 1 foes for 45 seconds",
+      "result": "PASS"
+    },
+    {
+      "name": "Natural AI honors cap with 3 foes for 45 seconds",
+      "result": "PASS"
+    },
+    {
+      "name": "Natural AI honors cap with 6 foes for 45 seconds",
+      "result": "PASS"
+    },
+    {
+      "name": "Natural AI honors cap with 9 foes for 45 seconds",
+      "result": "PASS"
+    },
+    {
+      "name": "Nine foes can still surround the player while only three engage",
+      "result": "PASS"
+    },
+    {
+      "name": "A global start gap prevents same-frame synchronized commitments",
+      "result": "PASS"
+    },
+    {
+      "name": "Lowering cap preserves committed attacks but denies new commitments",
+      "result": "PASS"
+    },
+    {
+      "name": "Cooldown after a combo is bounded by 1.2-2.0 seconds",
+      "result": "PASS"
+    },
+    {
+      "name": "short one telegraph is 0.55s",
+      "result": "PASS"
+    },
+    {
+      "name": "medium one telegraph is 0.65s",
+      "result": "PASS"
+    },
+    {
+      "name": "unarmed one telegraph is 0.45s",
+      "result": "PASS"
+    },
+    {
+      "name": "spear thrust telegraph is 0.95s",
+      "result": "PASS"
+    },
+    {
+      "name": "A committed enemy stops tracking 240 ms before impact",
+      "result": "PASS"
+    },
+    {
+      "name": "Passive targets never acquire natural attack commitments",
+      "result": "PASS"
+    },
+    {
+      "name": "Idle player is still defeated without training overrides",
+      "result": "PASS"
+    },
+    {
+      "name": "A 320 ms hit grace prevents same-frame HP deletion",
+      "result": "PASS"
+    },
+    {
+      "name": "Block and dodge costs are 18 and 15",
+      "result": "PASS"
+    },
+    {
+      "name": "Parry window is 200 ms without removing cooldown",
+      "result": "PASS"
+    },
+    {
+      "name": "Small, medium and large light damage and stamina contracts stay unchanged",
+      "result": "PASS"
+    },
+    {
+      "name": "Two-contact costs follow the revised dual-wield contract",
+      "result": "PASS"
+    },
+    {
+      "name": "Twinblade special has a 100-damage budget at either contact count",
+      "result": "PASS"
+    },
+    {
+      "name": "Twinblade full special actually deals 100 physical damage, not 320",
+      "result": "PASS"
+    },
+    {
+      "name": "Reach-focused builds have explicit stamina/commitment costs",
+      "result": "PASS"
+    },
+    {
+      "name": "short fire bonus is 20 and radius stays fixed",
+      "result": "PASS"
+    },
+    {
+      "name": "medium fire bonus is 30 and radius stays fixed",
+      "result": "PASS"
+    },
+    {
+      "name": "large fire bonus is 40 and radius stays fixed",
+      "result": "PASS"
+    },
+    {
+      "name": "Zero rune strength removes fire damage projectile",
+      "result": "PASS"
+    },
+    {
+      "name": "Live damage changes do not rewrite a running action",
+      "result": "PASS"
+    },
+    {
+      "name": "Live enemy tuning leaves current telegraph immutable",
+      "result": "PASS"
+    },
+    {
+      "name": "Per-weapon timing reaches actual events and total committed duration",
+      "result": "PASS"
+    },
+    {
+      "name": "Per-weapon reach updates collision and visual length together",
+      "result": "PASS"
+    },
+    {
+      "name": "Chain tuning reaches outbound and returning damage",
+      "result": "PASS"
+    },
+    {
+      "name": "Each weapon summary matches its constructed attacks",
+      "result": "PASS"
+    },
+    {
+      "name": "Unarmed remains twice as fast as short at baseline",
+      "result": "PASS"
+    },
+    {
+      "name": "Gentler preset changes pressure, not customized weapons or defense",
+      "result": "PASS"
+    },
+    {
+      "name": "Balance JSON export/import round trips all settings",
+      "result": "PASS"
+    },
+    {
+      "name": "Invalid numeric imports are rejected, not silently applied",
+      "result": "PASS"
+    },
+    {
+      "name": "Malformed and wrong-schema balance documents are rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Rest max below rest min is rejected on import",
+      "result": "PASS"
+    },
+    {
+      "name": "Fractional attacker caps are rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Unknown or prototype-like input fields cannot pollute config",
+      "result": "PASS"
+    },
+    {
+      "name": "Session report includes actual tuning and peak enemy pressure",
+      "result": "PASS"
+    },
+    {
+      "name": "Fresh balances do not share mutable nested records",
+      "result": "PASS"
+    }
+  ]
+}

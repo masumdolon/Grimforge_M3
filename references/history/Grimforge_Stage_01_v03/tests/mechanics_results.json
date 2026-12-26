@@ -1,0 +1,166 @@
+{
+  "passed": 40,
+  "total": 40,
+  "results": [
+    {
+      "name": "short: exact base contacts to defeat",
+      "result": "PASS"
+    },
+    {
+      "name": "medium: exact base contacts to defeat",
+      "result": "PASS"
+    },
+    {
+      "name": "large: exact base contacts to defeat",
+      "result": "PASS"
+    },
+    {
+      "name": "halberd: exact base contacts to defeat",
+      "result": "PASS"
+    },
+    {
+      "name": "chain: exact base contacts to defeat",
+      "result": "PASS"
+    },
+    {
+      "name": "unarmed: exact base contacts to defeat",
+      "result": "PASS"
+    },
+    {
+      "name": "short: 5 committed attacks empty stamina",
+      "result": "PASS"
+    },
+    {
+      "name": "medium: 3 committed attacks empty stamina",
+      "result": "PASS"
+    },
+    {
+      "name": "large: 2 committed attacks empty stamina",
+      "result": "PASS"
+    },
+    {
+      "name": "Unarmed is exactly twice short-sword attack rate",
+      "result": "PASS"
+    },
+    {
+      "name": "Unarmed order is left jab, right cross, left hook, right uppercut",
+      "result": "PASS"
+    },
+    {
+      "name": "Attacks cannot cancel into dodge, special, block or light",
+      "result": "PASS"
+    },
+    {
+      "name": "Facing is locked through attack and changes only after recovery",
+      "result": "PASS"
+    },
+    {
+      "name": "Special starts ready, is consumed, and restores at three defeats",
+      "result": "PASS"
+    },
+    {
+      "name": "One enemy cannot recharge a spent special",
+      "result": "PASS"
+    },
+    {
+      "name": "Exactly three unblocked enemy hits defeat the player",
+      "result": "PASS"
+    },
+    {
+      "name": "Holding block prevents HP loss and spends stamina",
+      "result": "PASS"
+    },
+    {
+      "name": "Back attacks bypass guard",
+      "result": "PASS"
+    },
+    {
+      "name": "Guard break costs one HP and staggers",
+      "result": "PASS"
+    },
+    {
+      "name": "Fresh RMB parry enables an invulnerable instant-kill stab",
+      "result": "PASS"
+    },
+    {
+      "name": "Parry spam cannot instantly reopen its timing window",
+      "result": "PASS"
+    },
+    {
+      "name": "Dodge follows WASD, not facing, and has invulnerability",
+      "result": "PASS"
+    },
+    {
+      "name": "Medium does not knock back; large does",
+      "result": "PASS"
+    },
+    {
+      "name": "Large special is a one-contact 100 damage overhead",
+      "result": "PASS"
+    },
+    {
+      "name": "Twinblade light has two contacts; default special has 16",
+      "result": "PASS"
+    },
+    {
+      "name": "Dual wield contacts keep separate hands and special thrust contacts",
+      "result": "PASS"
+    },
+    {
+      "name": "Chain normal reach equals large; damage equals short",
+      "result": "PASS"
+    },
+    {
+      "name": "Chain throw can hit a distant target outbound and returning",
+      "result": "PASS"
+    },
+    {
+      "name": "Halberd charge damages and displaces several targets",
+      "result": "PASS"
+    },
+    {
+      "name": "short fire crescent never grows",
+      "result": "PASS"
+    },
+    {
+      "name": "medium fire crescent never grows",
+      "result": "PASS"
+    },
+    {
+      "name": "large fire crescent never grows",
+      "result": "PASS"
+    },
+    {
+      "name": "Lightning special staggers all foes in the room",
+      "result": "PASS"
+    },
+    {
+      "name": "Poison special applies damage over time",
+      "result": "PASS"
+    },
+    {
+      "name": "All enemy patterns have requested contact counts",
+      "result": "PASS"
+    },
+    {
+      "name": "Every enemy thrust has a longer tell than a slash",
+      "result": "PASS"
+    },
+    {
+      "name": "Explicit nine-attacker override is available for stress testing",
+      "result": "PASS"
+    },
+    {
+      "name": "Normalized movement has equal diagonal speed",
+      "result": "PASS"
+    },
+    {
+      "name": "Pause freezes combat clocks and positions",
+      "result": "PASS"
+    },
+    {
+      "name": "Player cannot move outside room boundaries",
+      "result": "PASS"
+    }
+  ]
+}
