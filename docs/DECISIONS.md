@@ -19,3 +19,11 @@ Append entries; never erase rejected or superseded decisions. Separate design st
 New entry: ID, date, status, decision, reason, affected files, approval/evidence, supersedes ID (if any).
 
 | D013 | Provisional experiment authorized 2026-12-26 | Compare stylized 3D and minimalist dark fantasy on the same v0.3 medium-sword baseline. Tactical-action hybrid is an exploration direction; no new timing/control values approved. | Creator request; `source/browser/art_trials_01/`. Both visual trials implemented and technically checked; creator acceptance pending. No superseded locked decisions. |
+
+## Session 002 (2026-12-26)
+| ID | Status | Decision and rationale | Authority / evidence |
+|---|---|---|---|
+| D014 | Trial authorized; not accepted | Native Godot 3D 1–5 enemy lab, stylized/minimal dark fantasy, Blender desired. Browser look/motion rejected. No production migration; Blender unavailable, procedural meshes substituted and disclosed. | Creator request; 3D lab v0.1.0 scope record. |
+| D015 | Trial authorized; depth-lane choice superseded | Native 2D art/motion experiment with camera zoom and pan; 2D v0.1.0 depth lane was assistant's provisional interpretation, subsequently rejected. | Creator request and correction; 2D v0.1.0 scope record. |
+| D016 | Trial authorized; implemented in source, acceptance pending | True 2D horizontal movement with jump/gravity, no depth lane, increased editable dodge and mature visual approach. Exact defaults, W/Up jump, no air dodge/double jump, flat floor and height checks are disclosed provisional design choices. Supersedes D015 depth lane only; protected browser D008 unchanged. | Creator correction; 2D v0.2.0 scope and tests. |
+| D017 | Pending | No final art style/pipeline or balance acceptance. Creator playtest needed before further work. | Handoff, no latest feedback yet. |

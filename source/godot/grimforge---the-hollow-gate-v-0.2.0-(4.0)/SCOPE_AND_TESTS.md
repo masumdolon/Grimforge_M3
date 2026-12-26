@@ -1,0 +1,23 @@
+# M3 scope and delivery - v0.2.0
+
+Base: actual accessible `Grimforge_2D_Lab_v0.1.0` source and ZIP. User authorized a true 2D side-scroller, jump, longer editable dodge and a more mature art direction. The earlier browser v0.3, Godot 3D trial and 2D v0.1.0 are preserved; no PC/account/remote changes. Reviewed AGENTS.md, PROJECT.md, HANDOFF.md and relevant ART_STYLE.md and SYSTEMS.md (the latter describes the protected browser source, not this lab). No historical archives consulted.
+
+## Changes and decisions
+- `scripts/lab.gd`: horizontal A/D or arrow keys, W/Up jump, no depth input; fixed world floor Y=455; gravity 1500 px/s^2, adjustable jump height 80–180 px (130 default). One grounded jump, air steering while no action is committed. No air dodge or double jump. Jump cannot cancel attacks. No platform geometry beyond flat ground. Grounded enemies move only on X; contact checks use X reach and 64 px vertical tolerance. Body separation is horizontal, can be crossed with a sufficiently high jump or during a grounded dodge. Riposte requires grounded proximity. These are experimental 2D adaptation decisions, not accepted balance.
+- Dodge uses a cosine displacement integral: exact travel in unobstructed space at any tick rate, 170 px default instead of approximately 81 px, adjustable 60–320 px. Snapshotted distance; original 0.44 s duration, 15 stamina cost and invulnerability interval retained. Wall/actor separation can limit final net travel. Other combat timings, damage, basic combo AI, three-hit defeat, parry, charge and practice options retained. Camera zoom/pan/follow/recenter remain; default framing shifted to show side-on platform.
+- `scripts/actor.gd`: jump pose, shadow stays on the floor, no stationary walking animation, adjusted foot pivot, 2x sprite sampling. Character and weapon parts remain separate.
+- `tools/make_art.py`, `art_source/`, `assets/`: more realistic helmet/armor proportions, weathered plates, fabric folds, finer sword, restrained palette, foggy open gothic arches, flat stone platform. 18 original raster assets and 18 editable SVG sources. Background 3200x860; sprites 2x logical sizes. No external assets, subscriptions, or runtime dependencies. Fine pigment variation added by deterministic Python/Pillow/NumPy postprocessing. No claim of professional hand-painted art.
+- `tools/preview_art.py`, `ART_PREVIEW.jpg`: revised static composite using actual assets, visually inspected. `project.godot`: versioned display name; other project settings retained. `START_HERE.txt`, `SCOPE_AND_TESTS.md`, `tests/`: updated instructions and checks. `main.tscn` unchanged. No removals from base package.
+
+## Role ownership / capabilities
+Single-model sequential Architect integration; Combat and World (movement, collision and floor); Enemy AI (horizontal pursuit); Asset & Animation (art and jump pose); Camera & Effects (framing); UI (sliders); QA (self-review). No independent workers, no Godot/Blender binaries, no image-generation service, no PC access. Audio/progression not activated. Free/local authoring only. User's office laptop target remains Compatibility renderer and lightweight assets; performance unknown.
+
+## Executed evidence
+- `python tools/make_art.py` and `python tools/preview_art.py`: regenerated source/raster assets and static composition. Inspected preview visually.
+- `python tests/check_package.py`: actual output in `tests/package_check.txt`; static paths, readable SVG/PNG/JPEG, sprite sizes and source markers. Not a GDScript parser check.
+- `python tests/check_movement_math.py`: actual output in `tests/movement_math_check.txt`; independent mathematical checks mirroring source formulas at 30, 60, 120 and 144 Hz, 3 heights and 3 distances, both directions. Not engine execution.
+- `tests/smoke.gd`: supplied original combat checks plus new jump, dodge, collision, enemy and controls checks. NOT run here. On installed Godot: `godot --headless --path . --script res://tests/smoke.gd` (replace `godot` with the actual executable path).
+- Godot compilation, actual rendering, UI interaction, animation, combat balance, camera tracking and laptop performance remain unverified. Creator acceptance pending. No final-quality or production pipeline approval implied.
+
+## Delivery / rollback / next step
+Install `Grimforge_2D_Lab_v0.2.0` beside v0.1.0 in `source/godot/`. Import new `project.godot`, F5, and follow START_HERE.txt. Roll back by reopening v0.1.0; no existing folder overwrite. Next: creator tests W jump and longer dodge with passive enemies, then reviews 1v1/1v5 and art at zoom. Full end-session handoff not requested.

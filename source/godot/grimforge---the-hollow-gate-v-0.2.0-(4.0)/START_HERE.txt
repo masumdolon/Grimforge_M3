@@ -1,0 +1,38 @@
+GRIMFORGE / THE HOLLOW GATE - 2D COMBAT LAB v0.2.0
+
+INSTALL
+1. Extract the complete Grimforge_2D_Lab_v0.2.0 folder under Grimforge_M3/source/godot/.
+2. In Godot 4 Standard Project Manager, choose Import and select this folder's project.godot.
+3. Open and press F5. The lab starts paused for inspection.
+4. Press P or click START / RESET ENCOUNTER. Choose 1 vs 1 through 1 vs 5 on the right.
+
+CONTROLS
+A/D or Left/Right: move horizontally and face. W or Up: jump. S does nothing.
+LMB: light attack. F: special. RMB: hold guard / fresh timed parry.
+Release RMB and use LMB after a parry to finish (on the ground).
+Space: grounded directional dodge, 170 px by default; no air dodge.
+R: reset. P/Esc: pause. Wheel over arena: zoom. Middle mouse drag: pan.
+Home: recenter. Turn Follow player off to hold camera fixed.
+
+BALANCE PANEL
+Dodge dist. (px): 60-320, default 170. Jump height (px): 80-180, default 130.
+Changes apply to future actions. Dodge duration remains 0.44 s; stamina cost remains 15.
+The panel scrolls; all former attack/AI/defense settings remain available.
+Dodge may pass through opponents; arena bounds limit total travel. Jump over an opponent
+when high enough; strikes have a vertical range check. There is no free depth movement.
+Save tuning + session writes user://grimforge_2d_lab_session.json in this version's user data.
+
+FIRST ACCEPTANCE TEST
+Enable Passive enemies and Infinite stamina, select 1 vs 1, and move to clear ground.
+Walk left and right, press W, land on the same line, and dodge twice at 170 then 250 px.
+Try jumping across an enemy, then a normal duel and a five-enemy encounter.
+Pause and zoom in to review the artwork; use middle mouse to pan and Home to reset.
+
+LIMITS
+Native 2D flat arena trial (not a full platforming stage). Original procedural illustration with
+editable SVGs and higher-resolution transparent PNGs; not hand-painted production art.
+ART_PREVIEW.jpg is an actual asset composite, not a runtime screenshot. Godot is unavailable
+in the authoring environment. Static checks and independent movement math checks ran;
+Godot parser, actual inputs, runtime, frame rate and subjective feel are unverified.
+Smoke test is supplied but not executed. If an error occurs, send the file and line.
+Keep v0.1.0 and the earlier browser/3D prototypes unchanged. No Blender or extra plugin needed.

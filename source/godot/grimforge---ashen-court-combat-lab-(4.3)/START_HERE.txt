@@ -1,0 +1,34 @@
+GRIMFORGE / ASHEN COURT - NATIVE COMBAT LAB v0.1.0
+EXPERIMENTAL SOURCE PACKAGE - NOT RUNTIME VERIFIED
+
+1. Extract the ZIP to a normal folder on your PC.
+2. Open Godot 4 Standard (not .NET). In Project Manager choose Import.
+3. Select project.godot inside this folder. Click Import & Edit.
+4. Let Godot import the 26 GLB assets. Press F5 to launch the main scene.
+5. Select 1 vs 1 through 1 vs 5 in the right panel. Start / Reset Encounter.
+   On the office laptop, enable Low graphics and keep the camera at default.
+   Scroll the right panel to see all tuning and practice options.
+6. WASD move and face, LMB light, RMB hold guard / fresh press parry,
+   Space dodge, F special, R reset, P/Esc pause. Mouse does not aim.
+7. Save Tuning + Session writes grimforge_lab_session.json in Godot's
+   user data directory, normally %APPDATA%\Godot\app_userdata\<project name>.
+
+If Godot reports any script errors, send the first error including its file
+and line number. No Godot runtime is available in the build environment, so
+this package cannot be represented as a verified working executable.
+
+BLENDER WORKFLOW (optional, no Blender required for Godot import)
+The GLBs are original programmatically generated meshes, NOT Blender-rendered
+or hand-sculpted artwork. A Blender conversion script is provided. To create
+an editable .blend library in your local Blender 4 installation:
+  Open Command Prompt and run:
+  "C:\Program Files\Blender Foundation\Blender 4.5\blender.exe" --background --python "C:\YOUR_FOLDER\tools\blender_library.py"
+Change the example Blender executable and extracted project path to your actual
+paths. The script writes blender/Grimforge_Asset_Library.blend and individual
+GLBs to blender/exported/ (not over the supplied GLBs). Verify export and copy
+approved edited GLBs into assets/ to use them in Godot. The conversion script
+has not been run here. All source models are original, no copied reference art.
+
+Do not replace your v0.3 browser project with this folder. This is an isolated
+medium-sword test branch. Other builds, runes, production crafting, full motion
+capture/rigged animations and release-level assets are not migrated.

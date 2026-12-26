@@ -1,0 +1,33 @@
+GLB container and metadata valid: arch.glb
+GLB container and metadata valid: hollow_boot.glb
+GLB container and metadata valid: hollow_forearm.glb
+GLB container and metadata valid: hollow_head.glb
+GLB container and metadata valid: hollow_shin.glb
+GLB container and metadata valid: hollow_thigh.glb
+GLB container and metadata valid: hollow_torso.glb
+GLB container and metadata valid: hollow_upperarm.glb
+GLB container and metadata valid: lantern.glb
+GLB container and metadata valid: pillar.glb
+GLB container and metadata valid: rubble.glb
+GLB container and metadata valid: sword.glb
+GLB container and metadata valid: tile_0.glb
+GLB container and metadata valid: tile_1.glb
+GLB container and metadata valid: tile_2.glb
+GLB container and metadata valid: tile_3.glb
+GLB container and metadata valid: tile_4.glb
+GLB container and metadata valid: tile_5.glb
+GLB container and metadata valid: wall.glb
+GLB container and metadata valid: warden_boot.glb
+GLB container and metadata valid: warden_forearm.glb
+GLB container and metadata valid: warden_head.glb
+GLB container and metadata valid: warden_shin.glb
+GLB container and metadata valid: warden_thigh.glb
+GLB container and metadata valid: warden_torso.glb
+GLB container and metadata valid: warden_upperarm.glb
+Literal project references exist: project.godot
+Literal project references exist: main.tscn
+Literal project references exist: arena.gd
+Literal project references exist: actor.gd
+Literal project references exist: lab.gd
+All dynamic asset names present.
+PASS: package checks only; GDScript parsing, Godot execution and Blender export not checked.

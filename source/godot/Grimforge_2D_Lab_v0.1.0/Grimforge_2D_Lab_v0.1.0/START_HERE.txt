@@ -1,0 +1,26 @@
+GRIMFORGE / THE HOLLOW GATE — 2D COMBAT LAB v0.1.0
+
+INSTALL
+1. Extract this entire folder to Grimforge_M3/source/godot/.
+2. In Godot 4 Standard Project Manager choose Import and select this folder's project.godot.
+3. Open the project and press F5. It starts paused for inspection.
+4. Press P or click START / RESET ENCOUNTER to begin. Change 1 vs 1 through 1 vs 5 on the right.
+
+CONTROLS
+A/D left/right and face; W/S move within the shallow depth lane.
+LMB light attack; F special; RMB hold guard / fresh timed parry.
+Release RMB and use LMB after a parry for the finishing stab.
+Space directional dodge; R restart; P/Esc pause.
+Mouse wheel over the arena zooms; middle mouse drag pans; Home recenters.
+Turn Follow player off to hold the camera in a fixed position.
+Zoom/pan are visual only. The right panel scrolls to more balance controls.
+
+PRACTICE
+1. Start with 1 vs 1. Inspect idle, walk, anticipation, impact and recovery.
+2. Pause, zoom in, and look at grip and feet. Adjust timing, range, damage and AI pressure.
+3. Try 1 vs 5, then save tuning + results (user://grimforge_2d_lab_session.json).
+4. Try Low graphics on the office laptop if needed; the artwork is pre-rendered PNG.
+
+LIMITS
+Original graphic vector art, not hand-painted production artwork. ART_PREVIEW.jpg is a static composition, NOT an engine screenshot. No Blender needed. Godot is not installed in the authoring environment; actual parser, input, rendering, frame rate and combat feel have NOT been tested. Local smoke test source is provided. If Godot reports an error, send the file and line shown.
+This is a separate medium-sword trial, not a full browser v0.3 port. No jump, crafting, other weapon builds, runes, progression or production engine migration. No original source files overwritten. Delete only this new trial folder to roll back.

@@ -1,0 +1,4 @@
+res://main.tscn
+res://scripts/actor.gd
+res://scripts/lab.gd
+res://tests/smoke.gd

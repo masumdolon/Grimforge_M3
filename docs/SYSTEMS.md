@@ -31,3 +31,6 @@ Production Godot scenes, actual modular component crafting, procedural stages, l
 
 ## M3 access note
 This is the prior v0.3 handoff description, not a fresh inspection of source or images. Restore actual files before editing; paths and numeric defaults must be checked against the active release. Original reference paths are historical; see ASSET_MANIFEST.md for proposed local placement.
+
+## Session 002 branch boundary
+The above contracts describe protected browser v0.3.0; native labs do not implement complete parity. Active 2D v0.2.0 is a single medium-sword, 1–5 enemy trial with authorized horizontal-only locomotion, jump/gravity, longer editable dodge and adjustable camera. Exact values and provisional adaptation choices are in `source/godot/Grimforge_2D_Lab_v0.2.0/SCOPE_AND_TESTS.md` and authoritative source. Other builds/runes/crafting are outside scope. Do not silently carry trial defaults into production or change protected browser controls.
