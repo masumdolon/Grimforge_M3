@@ -1,0 +1,40 @@
+{
+  "style": "A / Stylized 3D",
+  "base": "0.3.0 Lantern Vault",
+  "models": [
+    {
+      "file": "player.glb",
+      "parts": 43,
+      "triangles": 2376,
+      "bytes": 207352
+    },
+    {
+      "file": "enemy.glb",
+      "parts": 44,
+      "triangles": 2400,
+      "bytes": 209728
+    },
+    {
+      "file": "sword.glb",
+      "parts": 10,
+      "triangles": 468,
+      "bytes": 38348
+    },
+    {
+      "file": "floor.glb",
+      "parts": 3,
+      "triangles": 11660,
+      "bytes": 1122404
+    },
+    {
+      "file": "wall.glb",
+      "parts": 3,
+      "triangles": 4008,
+      "bytes": 387784
+    }
+  ],
+  "lighting": "lighting.json",
+  "preview": "asset_sheet.png",
+  "provenance": "Original procedural geometry from supplied v0.3 mesh/rig and trial source. No external art imported.",
+  "limitations": "Static posed GLBs, not final rigged production assets."
+}

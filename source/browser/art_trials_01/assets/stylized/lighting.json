@@ -1,0 +1,58 @@
+{
+  "style": "A / Stylized 3D",
+  "lighting": {
+    "keyDirection": [
+      -0.55,
+      0.93,
+      0.48
+    ],
+    "key": [
+      0.86,
+      0.71,
+      0.56
+    ],
+    "ambient": [
+      0.28,
+      0.34,
+      0.42
+    ],
+    "upFill": [
+      0.12,
+      0.11,
+      0.1
+    ],
+    "rim": [
+      0.18,
+      0.28,
+      0.39
+    ],
+    "lantern": [
+      0.42,
+      0.2,
+      0.055
+    ],
+    "lanternPosition": [
+      0,
+      2.9,
+      -1
+    ],
+    "background": [
+      0.08,
+      0.11,
+      0.14
+    ],
+    "shading": "soft faceted warm key, cool fill"
+  },
+  "camera": {
+    "zoom": 2.45,
+    "pitch": 39,
+    "yaw": 18,
+    "panX": 0,
+    "panY": 0,
+    "mode": "duel",
+    "quality": "medium",
+    "cutaway": true,
+    "exposure": 1.0
+  },
+  "notes": "Browser light recipe, not a Godot scene. Static GLBs use vertex colors; runtime texture and shader remain in the HTML."
+}

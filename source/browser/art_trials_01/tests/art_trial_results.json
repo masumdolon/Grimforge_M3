@@ -1,0 +1,94 @@
+[
+  {
+    "style": "stylized",
+    "result": "PASS",
+    "html_sha256": "0c16e331b1358496bac6695aae2ccf23d1b4217c31330382ce53eb199d2519ea",
+    "local_file_open": "ERR_BLOCKED_BY_ADMINISTRATOR",
+    "browser_mode": "Chromium software GL, injected standalone HTML",
+    "webgl_error": 0,
+    "controls": "baseline, mouse no aim, WASD, LMB, F, Space, RMB, P, R",
+    "light_special_render_combinations": 29,
+    "external_requests": 0,
+    "page_errors": [],
+    "static_glb_models": [
+      {
+        "file": "player.glb",
+        "parts": 43,
+        "triangles": 2376,
+        "bytes": 207352
+      },
+      {
+        "file": "enemy.glb",
+        "parts": 44,
+        "triangles": 2400,
+        "bytes": 209728
+      },
+      {
+        "file": "sword.glb",
+        "parts": 10,
+        "triangles": 468,
+        "bytes": 38348
+      },
+      {
+        "file": "floor.glb",
+        "parts": 3,
+        "triangles": 11660,
+        "bytes": 1122404
+      },
+      {
+        "file": "wall.glb",
+        "parts": 3,
+        "triangles": 4008,
+        "bytes": 387784
+      }
+    ],
+    "creator_playtest": "pending",
+    "hardware_performance": "not measured"
+  },
+  {
+    "style": "minimal",
+    "result": "PASS",
+    "html_sha256": "e4c8cb190a07f8bba23ce00eedee4a42ba6b7fbf295c121f3faf7f1988a5ce1b",
+    "local_file_open": "ERR_BLOCKED_BY_ADMINISTRATOR",
+    "browser_mode": "Chromium software GL, injected standalone HTML",
+    "webgl_error": 0,
+    "controls": "baseline, mouse no aim, WASD, LMB, F, Space, RMB, P, R",
+    "light_special_render_combinations": 29,
+    "external_requests": 0,
+    "page_errors": [],
+    "static_glb_models": [
+      {
+        "file": "player.glb",
+        "parts": 41,
+        "triangles": 2244,
+        "bytes": 199676
+      },
+      {
+        "file": "enemy.glb",
+        "parts": 43,
+        "triangles": 2292,
+        "bytes": 204492
+      },
+      {
+        "file": "sword.glb",
+        "parts": 9,
+        "triangles": 364,
+        "bytes": 30136
+      },
+      {
+        "file": "floor.glb",
+        "parts": 2,
+        "triangles": 6512,
+        "bytes": 627256
+      },
+      {
+        "file": "wall.glb",
+        "parts": 2,
+        "triangles": 1036,
+        "bytes": 101544
+      }
+    ],
+    "creator_playtest": "pending",
+    "hardware_performance": "not measured"
+  }
+]

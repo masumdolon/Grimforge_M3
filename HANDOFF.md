@@ -1,17 +1,17 @@
-# Grimforge — active handoff
-M3 session 000 | Prepared 2026-12-26 | Source version reported: v0.3.0 Lantern Vault
+# Grimforge - active handoff
+M3 session 001 | 2026-12-26 | Protected base v0.3.0 Lantern Vault | Art Trial 01
 
-## Where we are
-M3 management framework approved and prepared. No prototype features changed. Prior release notes report a standalone WebGL1 browser build with eight preset builds, 29 loadout/rune combinations, 1–9 enemies, tuning, adjustable camera, articulated procedural characters, revised dual/chain/lightning behavior. v0.1 balance and v0.2 combat feel were unsatisfactory; v0.3 awaits creator playtest. Godot production implementation, component crafting, full stage and progression are unimplemented.
+## Current milestone
+Creator authorized two art-style samples: stylized 3D and minimalist dark fantasy, with tactical-action hybrid as an exploratory direction. Both standalone browser HTMLs and all requested asset categories are implemented in `source/browser/art_trials_01/`. No combat timing or control changes, no production pipeline selection or engine migration. Creator acceptance pending. Existing v0.3 remains the protected baseline.
 
-## Access and version
-Active target: source/browser/ (copy intact v0.3 release contents here). Expected entry: Grimforge_Stage_01_v03.html; original source/, build.py, presets/, tests/, guides and TEST_REPORT.md should remain in original release structure. None of those actual files or concept images were supplied for this M3 setup. Only the 12 original M1/M2 text files were available. Verify extracted source and update this record before code changes. No active Godot folder yet. Do not reconstruct missing source from notes or overwrite existing working copies.
+## Source and version
+Actual source is present in supplied repository snapshot `e5246820b92a7bbc05b51f655cf67c7609e83857`, under `references/history/Grimforge_Stage_01_v03/`; version 0.3.0. Historical HTML, code, build, presets, tests and reference media are untouched. Active art experiment is separate from the original restore instructions. No production Godot source established. Trial source/build instructions in `source/browser/art_trials_01/README.md`. Original reference art remains historical, not a licensed production asset.
 
-## Evidence and blockers
-Previous notes report 115/115 simulation checks and 16/16 Chromium groups; during earlier handoff simulation re-run and identical HTML rebuild were reported, browser suite not rerun. No new technical tests performed in M3 setup. Laptop performance, local file opening on Windows, other browsers, persistent storage and motion quality remain unverified. See docs/TEST_REPORT.md. Missing reference images and source must be restored from original package.
+## Verified vs pending
+Verified this session: original 40 mechanics + 50 balance + 25 v0.3 simulation checks (temporary copy); both HTMLs rendered through Chromium software GL, 29/29 original build/rune combinations each, basic real keyboard/mouse input checks, no external requests or JS errors; 10 static GLBs reopened and face orientations checked. Assets: player, sword, enemy, floor, wall and lighting recipe for each style. Previous original browser 16/16 groups are reported historical evidence, not a rerun of that full suite. Local-file launch blocked by managed Chromium; Windows local launch, laptop performance, subjective foot contact/grip/combat feel, and creator preference are unverified. See trial `tests/` and `docs/TEST_REPORT.md`.
 
 ## Next exact step
-On Windows, install this framework following START_HERE.md; restore latest original release and relevant reference images. Then open the existing HTML on office laptop, choose Low if needed, click Start baseline duel and check one medium-sword exchange. Report motion/readability/performance separately from balance. Do not add content yet.
+Open both trial HTMLs on the office laptop, set identical Camera quality (Low if needed), click Start baseline duel and compare one medium-sword exchange. Record preference A/B/neither, readability, motion, performance separately. Then authorize one focused tactical-hybrid timing experiment if desired. Do not build more assets or migrate to Godot yet.
 
-## Next chat
-Use prompts/NEW_CHAT.txt. Report actual available capabilities and active version. Architect + QA for initial verification; combat/animation/camera only if feedback requests changes. No remaining approval for new implementation is implied by M3 approval.
+## Delivery and access
+Local integration commit prepared from ZIP snapshot. Remote GitHub push unavailable (network DNS failure; GitHub connection not established). No actual remote branch changed. Provide patch and updated ZIP. Architect, Asset & Animation, Camera & Effects, and QA reviewed sequentially in one model, no independent workers. No new production approval implied.

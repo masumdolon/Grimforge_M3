@@ -19,3 +19,6 @@ One medium-sword slash, clear foot contact, no limb stretching, coherent grip, b
 
 ## M3 access note
 This is the prior v0.3 handoff description, not a fresh inspection of source or images. Restore actual files before editing; paths and numeric defaults must be checked against the active release. Original reference paths are historical; see ASSET_MANIFEST.md for proposed local placement.
+
+## M3 Art Trial 01 (2026-12-26)
+Two creator-authorized alternatives are available in `source/browser/art_trials_01/`: Copper Court (stylized faceted 3D, teal/brass and copper, warm light) and Ash Sanctum (graphic charcoal/ivory/crimson, angular masks and sparse floor). Both share the existing articulation, medium-sword baseline and default trial camera; only presentation differs. Each has generated geometry, standalone HTML, static GLB inspection assets and lighting recipe. These are small comparison samples, not final artwork; D005/D007 motion gates remain in force. Final art direction and production pipeline remain undecided.

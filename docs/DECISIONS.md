@@ -17,3 +17,5 @@ Append entries; never erase rejected or superseded decisions. Separate design st
 | D012 | Locked | M3 selective roles/context, source access, approval gates, versioning, QA and creator acceptance. | Creator approval 2026-12-26 |
 
 New entry: ID, date, status, decision, reason, affected files, approval/evidence, supersedes ID (if any).
+
+| D013 | Provisional experiment authorized 2026-12-26 | Compare stylized 3D and minimalist dark fantasy on the same v0.3 medium-sword baseline. Tactical-action hybrid is an exploration direction; no new timing/control values approved. | Creator request; `source/browser/art_trials_01/`. Both visual trials implemented and technically checked; creator acceptance pending. No superseded locked decisions. |

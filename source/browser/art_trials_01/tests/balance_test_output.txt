@@ -1,0 +1,52 @@
+PASS Auto attack cap: 1 foes -> 1
+PASS Auto attack cap: 2 foes -> 2
+PASS Auto attack cap: 3 foes -> 2
+PASS Auto attack cap: 4 foes -> 2
+PASS Auto attack cap: 6 foes -> 2
+PASS Auto attack cap: 7 foes -> 3
+PASS Auto attack cap: 9 foes -> 3
+PASS Natural AI honors cap with 1 foes for 45 seconds
+PASS Natural AI honors cap with 3 foes for 45 seconds
+PASS Natural AI honors cap with 6 foes for 45 seconds
+PASS Natural AI honors cap with 9 foes for 45 seconds
+PASS Nine foes can still surround the player while only three engage
+PASS A global start gap prevents same-frame synchronized commitments
+PASS Lowering cap preserves committed attacks but denies new commitments
+PASS Cooldown after a combo is bounded by 1.2-2.0 seconds
+PASS short one telegraph is 0.55s
+PASS medium one telegraph is 0.65s
+PASS unarmed one telegraph is 0.45s
+PASS spear thrust telegraph is 0.95s
+PASS A committed enemy stops tracking 240 ms before impact
+PASS Passive targets never acquire natural attack commitments
+PASS Idle player is still defeated without training overrides
+PASS A 320 ms hit grace prevents same-frame HP deletion
+PASS Block and dodge costs are 18 and 15
+PASS Parry window is 200 ms without removing cooldown
+PASS Small, medium and large light damage and stamina contracts stay unchanged
+PASS Two-contact costs follow the revised dual-wield contract
+PASS Twinblade special has a 100-damage budget at either contact count
+PASS Twinblade full special actually deals 100 physical damage, not 320
+PASS Reach-focused builds have explicit stamina/commitment costs
+PASS short fire bonus is 20 and radius stays fixed
+PASS medium fire bonus is 30 and radius stays fixed
+PASS large fire bonus is 40 and radius stays fixed
+PASS Zero rune strength removes fire damage projectile
+PASS Live damage changes do not rewrite a running action
+PASS Live enemy tuning leaves current telegraph immutable
+PASS Per-weapon timing reaches actual events and total committed duration
+PASS Per-weapon reach updates collision and visual length together
+PASS Chain tuning reaches outbound and returning damage
+PASS Each weapon summary matches its constructed attacks
+PASS Unarmed remains twice as fast as short at baseline
+PASS Gentler preset changes pressure, not customized weapons or defense
+PASS Balance JSON export/import round trips all settings
+PASS Invalid numeric imports are rejected, not silently applied
+PASS Malformed and wrong-schema balance documents are rejected
+PASS Rest max below rest min is rejected on import
+PASS Fractional attacker caps are rejected
+PASS Unknown or prototype-like input fields cannot pollute config
+PASS Session report includes actual tuning and peak enemy pressure
+PASS Fresh balances do not share mutable nested records
+
+50/50 balance checks passed.

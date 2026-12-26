@@ -1,0 +1,14 @@
+{
+  "stylized": {
+    "id":"stylized", "label":"A / Stylized 3D", "chamber":"THE COPPER COURT", "file":"Grimforge_Art_Trial_A_Stylized_3D.html",
+    "palette":{"player":{"armor":[0.29,0.59,0.60],"trim":[0.88,0.66,0.31],"cloth":[0.13,0.27,0.38],"dark":[0.10,0.16,0.20],"mask":[0.68,0.78,0.76]},"enemy":{"armor":[0.66,0.29,0.19],"trim":[0.82,0.53,0.29],"cloth":[0.35,0.11,0.16],"dark":[0.17,0.10,0.10],"mask":[0.75,0.55,0.43]},"sword":{"steel":[0.77,0.88,0.91],"brass":[0.91,0.65,0.28],"leather":[0.14,0.23,0.25]}},
+    "lighting":{"keyDirection":[-0.55,0.93,0.48],"key":[0.86,0.71,0.56],"ambient":[0.28,0.34,0.42],"upFill":[0.12,0.11,0.10],"rim":[0.18,0.28,0.39],"lantern":[0.42,0.20,0.055],"lanternPosition":[0,2.9,-1],"background":[0.08,0.11,0.14],"shading":"soft faceted warm key, cool fill"},
+    "camera":{"zoom":2.45,"pitch":39,"yaw":18,"panX":0,"panY":0,"mode":"duel","quality":"medium","cutaway":true,"exposure":1.0}
+  },
+  "minimal": {
+    "id":"minimal", "label":"B / Minimalist dark fantasy", "chamber":"THE ASH SANCTUM", "file":"Grimforge_Art_Trial_B_Minimalist_Dark_Fantasy.html",
+    "palette":{"player":{"armor":[0.20,0.23,0.27],"trim":[0.78,0.81,0.77],"cloth":[0.075,0.085,0.105],"dark":[0.06,0.07,0.09],"mask":[0.88,0.90,0.84]},"enemy":{"armor":[0.32,0.14,0.16],"trim":[0.88,0.20,0.20],"cloth":[0.13,0.045,0.06],"dark":[0.08,0.065,0.075],"mask":[0.79,0.16,0.19]},"sword":{"steel":[0.86,0.90,0.88],"brass":[0.49,0.51,0.51],"leather":[0.09,0.10,0.12]}},
+    "lighting":{"keyDirection":[-0.55,0.93,0.48],"key":[0.87,0.90,0.93],"ambient":[0.17,0.19,0.23],"upFill":[0.055,0.06,0.075],"rim":[0.30,0.31,0.37],"lantern":[0.16,0.025,0.04],"lanternPosition":[0,2.9,-1],"background":[0.025,0.027,0.039],"shading":"three-band graphic shading, cool key, red accent"},
+    "camera":{"zoom":2.45,"pitch":39,"yaw":18,"panX":0,"panY":0,"mode":"duel","quality":"medium","cutaway":true,"exposure":1.0}
+  }
+}
